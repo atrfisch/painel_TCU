@@ -1,7 +1,7 @@
 {
  "versao": 2,
- "gerado_em": "2026-12-24T16:22:15.255046+00:00",
- "gerado_em_br": "24/12/2026 às 16:22",
+ "gerado_em": "2026-12-25T16:18:23.784406+00:00",
+ "gerado_em_br": "25/12/2026 às 16:18",
  "ancora_btcu": 23240,
  "tem_estado": true,
  "avisos": [],
@@ -9,8 +9,8 @@
   "processos": 79,
   "movimentacoes": 234,
   "abertos": 79,
-  "encerrados_ocultos": 710,
-  "so_interesse": 40
+  "encerrados_ocultos": 885,
+  "so_interesse": 41
  },
  "garantidos": [
   "025.632/2024-8",
@@ -30,29 +30,7 @@
   "022.852/2025-5",
   "011.526/2022-0"
  ],
- "novos_processos": [
-  {
-   "processo": "009.760/2026-1",
-   "orgaos": [
-    "MPO",
-    "SE"
-   ],
-   "assunto": "Avaliação do financiamento do RGPS",
-   "natureza": "Relatório de Auditoria",
-   "relator": "Benjamin Zymler",
-   "estado": "Aberto"
-  },
-  {
-   "processo": "041.252/2021-7",
-   "orgaos": [
-    "SOF"
-   ],
-   "assunto": "Monitoramento de determinações/recomendações constantes nos subitens 9.2 a 9.6 do Acórdão 1896/2021-TCU-Plenário, proferido no TC 031.532/2020-9, que cuidou de Auditoria de Natureza Operacional, tendo por objeto averiguar a adequabilidade dos componentes de governança do Fundo Setorial do Audiovisual (FSA), o qual constitui a principal política pública de fomento ao setor audiovisual brasileiro",
-   "natureza": "Monitoramento",
-   "relator": "Marcos Bemquerer",
-   "estado": "Aberto"
-  }
- ],
+ "novos_processos": [],
  "andamentos_novos": [
   {
    "processo": "016.950/2026-7",
@@ -62,56 +40,9 @@
    ],
    "assunto": "Auditoria Operacional sobre Emendas Parlamentares na Saúde",
    "data": "2026-12-24T00:00:00+00:00",
-   "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudSaúde",
+   "descricao": "Processo enviado de Seproc para AudSaúde/D-Ceis. (Diretoria de Fiscalização do Complexo Econômico-Industrial da Saúde)",
    "acordao": null,
    "novo_no_radar": false
-  },
-  {
-   "processo": "016.950/2026-7",
-   "orgaos": [
-    "MPO",
-    "SOF"
-   ],
-   "assunto": "Auditoria Operacional sobre Emendas Parlamentares na Saúde",
-   "data": "2026-12-23T00:00:00+00:00",
-   "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudSaúde",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "025.418/2026-2",
-   "orgaos": [
-    "MPO",
-    "SE"
-   ],
-   "assunto": "Representação referente ao ato de gestão (Objeto: Destinação de recursos do superávit financeiro do Fundo de Defesa da Economia Cafeeira (Funcafé) ao Fundo Nacional sobre Mudança do Clima e ao Ministério da Fazenda, para financiamento de projetos climáticos e do Programa Move Brasil.)",
-   "data": "2026-12-23T00:00:00+00:00",
-   "descricao": "Registrada resposta de comunicação do Ofício 47800/2026-TCU/Seproc.",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "022.422/2026-9",
-   "orgaos": [
-    "MPO"
-   ],
-   "assunto": "022.422/2026-9 - Denúncia",
-   "data": "2026-12-22T00:00:00+00:00",
-   "descricao": "Registrada ausência de ciência de comunicação do Ofício 47045/2026-TCU/Seproc.",
-   "acordao": null,
-   "novo_no_radar": false
-  },
-  {
-   "processo": "009.760/2026-1",
-   "orgaos": [
-    "MPO",
-    "SE"
-   ],
-   "assunto": "Avaliação do financiamento do RGPS",
-   "data": "2026-12-22T00:00:00+00:00",
-   "descricao": "Registrada ciência de comunicação do Ofício 49785/2026-TCU/Seproc via CONECTA TCU por RAISSA MORAIS CRUZEIRO em nome de Secretaria-Executiva do Ministério do Planejamento e Orçamento",
-   "acordao": null,
-   "novo_no_radar": true
   }
  ],
  "tem_baseline": true,
@@ -120,8 +51,8 @@
    "orgao": "MPO",
    "nome": "Ministério do Planejamento e Orçamento",
    "total": 73,
-   "como_unidade": 36,
-   "como_interessado": 37
+   "como_unidade": 35,
+   "como_interessado": 38
   },
   {
    "orgao": "AECI",
@@ -154,9 +85,9 @@
   {
    "orgao": "SMA",
    "nome": "Secretaria de Monitoramento e Avaliação",
-   "total": 1,
-   "como_unidade": 1,
-   "como_interessado": 0
+   "total": 4,
+   "como_unidade": 0,
+   "como_interessado": 4
   }
  ],
  "por_tipo": [
@@ -413,6 +344,7 @@
     "AECI",
     "MPO",
     "SE",
+    "SMA",
     "SOF"
    ],
    "assunto": "Auditoria Operacional com aspectos de conformidade sobre a execução de projetos/programas públicos custeados com recursos públicos que transitam fora do Orçamento Geral da União.",
@@ -502,12 +434,12 @@
    "movimentacoes": [
     {
      "data": "2026-12-24T00:00:00+00:00",
-     "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudSaúde",
+     "descricao": "Processo enviado de Seproc para AudSaúde/D-Ceis. (Diretoria de Fiscalização do Complexo Econômico-Industrial da Saúde)",
      "fase": null,
      "acordao": null
     },
     {
-     "data": "2026-12-23T00:00:00+00:00",
+     "data": "2026-12-24T00:00:00+00:00",
      "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudSaúde",
      "fase": null,
      "acordao": null
@@ -515,11 +447,11 @@
    ],
    "ultima_movimentacao": {
     "data": "2026-12-24T00:00:00+00:00",
-    "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudSaúde",
+    "descricao": "Processo enviado de Seproc para AudSaúde/D-Ceis. (Diretoria de Fiscalização do Complexo Econômico-Industrial da Saúde)",
     "fase": null,
     "acordao": null
    },
-   "fase_atual": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudSaúde",
+   "fase_atual": "Processo enviado de Seproc para AudSaúde/D-Ceis. (Diretoria de Fiscalização do C",
    "atualizado_em": "2026-12-24T00:00:00+00:00",
    "url_push": "https://pesquisa.apps.tcu.gov.br/#/push/processo?numero=1695020267",
    "garantido": false
@@ -962,6 +894,7 @@
     "AECI",
     "MPO",
     "SE",
+    "SMA",
     "SOF"
    ],
    "orgaos_unidade": [],
@@ -969,6 +902,7 @@
     "AECI",
     "MPO",
     "SE",
+    "SMA",
     "SOF"
    ],
    "vinculo": "interessado",
@@ -2913,15 +2847,13 @@
     "SE",
     "SMA"
    ],
-   "orgaos_unidade": [
-    "MPO",
-    "SMA"
-   ],
+   "orgaos_unidade": [],
    "orgaos_interessado": [
     "MPO",
-    "SE"
+    "SE",
+    "SMA"
    ],
-   "vinculo": "unidade",
+   "vinculo": "interessado",
    "acordao": null,
    "movimentacoes": [
     {
@@ -3150,6 +3082,7 @@
    "orgaos": [
     "MPO",
     "SEPLAN",
+    "SMA",
     "SOF"
    ],
    "orgaos_unidade": [
@@ -3157,7 +3090,8 @@
     "SOF"
    ],
    "orgaos_interessado": [
-    "SEPLAN"
+    "SEPLAN",
+    "SMA"
    ],
    "vinculo": "unidade",
    "acordao": "2616/2026",
@@ -4251,6 +4185,7 @@
     "MPO",
     "SE",
     "SEPLAN",
+    "SMA",
     "SOF"
    ],
    "orgaos_unidade": [],
@@ -4259,6 +4194,7 @@
     "MPO",
     "SE",
     "SEPLAN",
+    "SMA",
     "SOF"
    ],
    "vinculo": "interessado",
@@ -5075,6 +5011,7 @@
     "AECI",
     "MPO",
     "SE",
+    "SMA",
     "SOF"
    ],
    "estado": "Aberto",
@@ -5129,7 +5066,7 @@
  "movimentacoes": [
   {
    "data": "2026-12-24T00:00:00+00:00",
-   "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudSaúde",
+   "descricao": "Processo enviado de Seproc para AudSaúde/D-Ceis. (Diretoria de Fiscalização do Complexo Econômico-Industrial da Saúde)",
    "fase": null,
    "acordao": null,
    "processo": "016.950/2026-7",
@@ -5142,7 +5079,7 @@
    "estado": "Aberto"
   },
   {
-   "data": "2026-12-23T00:00:00+00:00",
+   "data": "2026-12-24T00:00:00+00:00",
    "descricao": "Documento Elementos comprobatórios/Evidências juntado ao processo por AudSaúde",
    "fase": null,
    "acordao": null,
@@ -5365,6 +5302,7 @@
     "AECI",
     "MPO",
     "SE",
+    "SMA",
     "SOF"
    ],
    "estado": "Aberto"
@@ -5443,6 +5381,7 @@
     "AECI",
     "MPO",
     "SE",
+    "SMA",
     "SOF"
    ],
    "estado": "Aberto"
@@ -5530,6 +5469,7 @@
     "AECI",
     "MPO",
     "SE",
+    "SMA",
     "SOF"
    ],
    "estado": "Aberto"
@@ -5958,6 +5898,7 @@
     "AECI",
     "MPO",
     "SE",
+    "SMA",
     "SOF"
    ],
    "estado": "Aberto"
@@ -6705,6 +6646,7 @@
    "orgaos": [
     "MPO",
     "SEPLAN",
+    "SMA",
     "SOF"
    ],
    "estado": "Aberto"
@@ -6734,6 +6676,7 @@
    "orgaos": [
     "MPO",
     "SEPLAN",
+    "SMA",
     "SOF"
    ],
    "estado": "Aberto"
@@ -6749,6 +6692,7 @@
    "orgaos": [
     "MPO",
     "SEPLAN",
+    "SMA",
     "SOF"
    ],
    "estado": "Aberto"
@@ -7140,6 +7084,7 @@
    "orgaos": [
     "MPO",
     "SEPLAN",
+    "SMA",
     "SOF"
    ],
    "estado": "Aberto"
@@ -7666,6 +7611,7 @@
     "MPO",
     "SE",
     "SEPLAN",
+    "SMA",
     "SOF"
    ],
    "estado": "Encerrado"
@@ -7848,6 +7794,7 @@
     "MPO",
     "SE",
     "SEPLAN",
+    "SMA",
     "SOF"
    ],
    "estado": "Encerrado"
@@ -7865,6 +7812,7 @@
     "MPO",
     "SE",
     "SEPLAN",
+    "SMA",
     "SOF"
    ],
    "estado": "Encerrado"
